@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skins para Deadlock</title>
+<meta name="description" content="Skins para héroes de Deadlock: míralas por todos lados y descarga el .vpk.">
+<meta name="theme-color" content="#11302b">
+<link rel="icon" type="image/png" href="img/icono.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Federo&family=Sofia+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="estilo.css">
+<link rel="canonical" href="https://m3ntzer.github.io/deadlock-skins/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Skins para Deadlock">
+<meta property="og:description" content="Míralas por todos lados y descarga el .vpk.">
+<meta property="og:url" content="https://m3ntzer.github.io/deadlock-skins/">
+<meta property="og:image" content="https://m3ntzer.github.io/deadlock-skins/img/compartir.jpg">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<a class="saltar" href="#skins">Ir a las skins</a>
+
+<header class="portada">
+  <div class="ancho portada-texto">
+    <h1>Skins para Deadlock</h1>
+    <div>
+      <p id="resumen"></p>
+      <nav aria-label="Secciones">
+        <a href="#skins">Skins</a>
+        <a href="#contenedor">Contenedor de almas</a>
+        <a href="#instalar">Instalar</a>
+        <a href="#preguntas">Preguntas</a>
+      </nav>
+    </div>
+  </div>
+  <div class="fila" id="fila"></div>
+</header>
+
+<main>
+  <section id="skins" class="ancho">
+    <div class="encabezado">
+      <h2>Elige una skin</h2>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por héroe"></div>
+    </div>
+    <p class="oculto" id="aviso" aria-live="polite"></p>
+    <div class="tarjetas" id="tarjetas"></div>
+  </section>
+
+  <section id="contenedor" class="contenedor">
+    <img src="img/soul-container-copper.webp" width="2000" height="500" loading="lazy" alt="Copper, un gato naranjo y blanco, visto de cerca, de tres cuartos, de lado y de espalda">
+    <div class="ancho contenedor-texto">
+      <h2>Copper</h2>
+      <div>
+        <p>Mi gato Copper como contenedor de almas. Reemplaza la esfera, tanto en el suelo como cuando lo llevas en la cintura. Se puede usar junto con cualquier skin de esta página.</p>
+        <a class="boton" id="bajar-gato" download></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="instalar" class="ancho">
+    <h2>Instalar</h2>
+    <div class="caminos">
+      <div>
+        <h3>Con Deadlock Mod Manager</h3>
+        <ol>
+          <li>Descarga el <code>.vpk</code> de la skin.</li>
+          <li>Agrégalo como mod local.</li>
+          <li>Actívalo y apaga cualquier otra skin del mismo héroe.</li>
+        </ol>
+      </div>
+      <div>
+        <h3>A mano</h3>
+        <ol>
+          <li>En Steam, haz clic derecho en Deadlock y elige Administrar, Ver archivos locales.</li>
+          <li>Entra a <code>game\citadel\addons</code>. Si la carpeta <code>addons</code> no existe, créala.</li>
+          <li>Copia ahí el archivo y cámbiale el nombre a <code>pak05_dir.vpk</code>, o a otro número que no estés usando.</li>
+        </ol>
+        <p>Para quitar la skin, borra ese archivo.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="preguntas" class="ancho preguntas">
+    <h2>Preguntas</h2>
+    <div>
+      <details><summary>¿Las ven los demás jugadores?</summary><p>No. Solo cambian lo que ves y escuchas tú. El resto ve al héroe normal.</p></details>
+      <details><summary>¿Dan alguna ventaja?</summary><p>No. No cambian estadísticas ni hitboxes, solo el aspecto y, en algunas versiones, los sonidos.</p></details>
+      <details><summary>¿Puedo usar varias a la vez?</summary><p>Sí, si son de héroes distintos. Dos skins del mismo héroe reemplazan el mismo modelo, así que activa solo una.</p></details>
+      <details><summary>¿Qué pasa si el juego se actualiza?</summary><p>Una actualización puede romper una skin. Si ves algo raro, quítala y espera una versión nueva.</p></details>
+      <details><summary>¿Cómo están hechas?</summary><p>Con ayuda de inteligencia artificial. Yo dirijo el diseño, y los modelos, las texturas y los sonidos se crean con herramientas de IA.</p></details>
+      <details><summary>¿Es oficial?</summary><p>No. Son mods hechos por un fan, sin relación con Valve, y se usan bajo tu propia responsabilidad.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer class="ancho">
+  <p>Deadlock y sus personajes son de Valve. Por favor, no vuelvas a subir estas skins a otros sitios ni las vendas.</p>
+</footer>
+
+<dialog id="grande" aria-labelledby="grande-titulo">
+  <div class="grande-barra">
+    <h2 id="grande-titulo"></h2>
+    <button type="button" class="cerrar" id="cerrar">Cerrar</button>
+  </div>
+  <div id="grande-cuerpo"></div>
+</dialog>
+
+<noscript><p class="ancho">Esta página necesita JavaScript para mostrar las skins.</p></noscript>
+<script src="datos.js"></script>
+<script src="galeria.js"></script>
+</body>
+</html>
