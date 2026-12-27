@@ -1,4 +1,4 @@
-# Skins para Deadlock
+# Mentzer Deadlock Skins
 
 Página: https://m3ntzer.github.io/deadlock-skins/
 
