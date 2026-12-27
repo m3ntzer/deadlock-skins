@@ -38,7 +38,7 @@ code { font-family: Consolas, ui-monospace, monospace; font-size: .92em; color: 
   display: grid; grid-template-columns: 1fr minmax(0, 25rem); gap: 1.5rem 3rem; align-items: end;
   padding-block: clamp(1.75rem, 4vw, 3rem) clamp(1.25rem, 2.5vw, 2rem);
 }
-h1 { font-size: clamp(3rem, 8.2vw, 6.75rem); line-height: 1.02; letter-spacing: -.015em; }
+h1 { font-family: "Bowlby One", "Arial Black", Impact, sans-serif; font-size: clamp(2.75rem, 6vw, 5.4rem); line-height: 1; }
 nav { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; margin-top: .75rem; }
 nav a { padding-block: .25rem; }
 
