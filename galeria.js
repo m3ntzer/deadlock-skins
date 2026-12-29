@@ -24,7 +24,7 @@
   // Portada: todas en fila
   for (const s of skins) {
     const a = nodo("a", { className: "panel", href: "#" + s.id },
-      nodo("img", { src: `img/${s.versiones[0].img}-frente.webp`, alt: "", width: 540, height: 750 }),
+      nodo("img", { src: `img/${s.versiones[0].img}-frente.webp?v=62950abc`, alt: "", width: 540, height: 750 }),
       nodo("span", {}, nodo("b", { textContent: s.nombre, lang: "en" }), s.heroe));
     a.addEventListener("click", () => filtrar(null));
     $("fila").append(a);
@@ -67,7 +67,7 @@
     const boton = nodo("a", { className: "boton" });
     const elegir = (v) => {
       actual = v;
-      const src = `img/${v.img}.webp`;
+      const src = `img/${v.img}.webp?v=62950abc`;
       if (img.getAttribute("src") !== src) img.src = src;
       img.alt = `${s.nombre} desde ${s.vistas} ángulos`;
       ponerDescarga(boton, v);
@@ -118,12 +118,12 @@
   function abrir(s, v) {
     $("grande-titulo").textContent = `${s.nombre}, ${s.heroe}`;
     const hoja = nodo("div", { className: "hoja", tabIndex: 0 },
-      nodo("img", { src: `img/${v.img}-grande.webp`, alt: `${s.nombre} desde ${s.vistas} ángulos`, width: v.medida[0], height: v.medida[1] }));
+      nodo("img", { src: `img/${v.img}-grande.webp?v=62950abc`, alt: `${s.nombre} desde ${s.vistas} ángulos`, width: v.medida[0], height: v.medida[1] }));
     const partes = [hoja];
     if (s.capturas.length) {
       partes.push(nodo("div", { className: "capturas" }, nodo("h3", { textContent: "En el juego" }),
         nodo("div", {}, ...s.capturas.map((c, i) => nodo("img", {
-          src: `img/${c.img}.webp`, alt: `${s.nombre} en el juego, captura ${i + 1}`, width: c.medida[0], height: c.medida[1],
+          src: `img/${c.img}.webp?v=62950abc`, alt: `${s.nombre} en el juego, captura ${i + 1}`, width: c.medida[0], height: c.medida[1],
         })))));
     }
     $("grande-cuerpo").replaceChildren(...partes);
