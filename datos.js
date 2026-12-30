@@ -202,6 +202,27 @@ window.DATOS = {
     }
    ],
    "capturas": []
+  },
+  {
+   "id": "calico-alley-cat",
+   "heroe": "Calico",
+   "nombre": "Alley Cat",
+   "texto": "Ropa de calle con alma de gata: polera crema con un gato de colmillos atrás, jeans anchos color vino, audífonos grandes y zapatillas de skate. Habilidades a juego.",
+   "vistas": 4,
+   "versiones": [
+    {
+     "id": "sin-sonidos",
+     "nombre": "Sonidos originales",
+     "img": "calico-alley-cat-sin-sonidos",
+     "medida": [
+      2880,
+      1000
+     ],
+     "archivo": "calico-alley-cat-sin-sonidos.vpk",
+     "mb": 103.9
+    }
+   ],
+   "capturas": []
   }
  ],
  "contenedor": {
